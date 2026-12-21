@@ -1,0 +1,20 @@
+{
+  "clues": [
+    "I really love calling you by this name. ❤️",
+    "You might have seen me mention this name in my birthday wishes, WhatsApp status or Instagram story. 👀",
+    "This is the name under which I have saved your contact on my phone. 📱"
+  ],
+  "photos": [
+    {"file": "media/photos/p1.jpg",  "caption": "Butterfly smiles 🦋"},
+    {"file": "media/photos/p2.jpg",  "caption": "Side by side 💗"},
+    {"file": "media/photos/p3.jpg",  "caption": "Golden hour 🌅"},
+    {"file": "media/photos/p4.jpg",  "caption": "Sweet moments 🌸"},
+    {"file": "media/photos/p5.jpg",  "caption": "Just us 💕"},
+    {"file": "media/photos/p6.jpg",  "caption": "Heart for you 💞"},
+    {"file": "media/photos/p7.jpg",  "caption": "My day 🤍"},
+    {"file": "media/photos/p8.jpg",  "caption": "Close to my heart 💖"},
+    {"file": "media/photos/p9.jpg",  "caption": "Smile, bestie 😊"},
+    {"file": "media/photos/p10.jpg", "caption": "Forever smiles ✨"}
+  ],
+  "music": "media/audio/song.mp3"
+}
