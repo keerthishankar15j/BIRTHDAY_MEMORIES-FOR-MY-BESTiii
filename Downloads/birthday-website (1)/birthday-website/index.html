@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <title>A Little World Just For You</title>
-<meta name="claude:search" content="A pastel pink 21st birthday surprise website with a password gate, seven gift boxes, a friendship story timeline, a Polaroid photo gallery, a secret letter and a birthday cake finale. Like a digital scrapbook or birthday card.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%92%97%3C/text%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;600;700&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{--blush:#ffd6e3;--rose:#ff8fb8;--baby:#ffeaf2;--lav:#e6d8ff;--peach:#ffe4d3;--deep:#c2417a;--ink:#5a2342;box-sizing:border-box;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -79,11 +79,7 @@ input[type=password],input[type=text],textarea{width:100%;font:inherit;padding:.
 .big{font-family:"Great Vibes";font-size:clamp(2.2rem,7vw,4rem);color:var(--deep)}
 footer{text-align:center;padding:2rem 1rem;font-family:"Great Vibes";font-size:1.6rem;color:var(--deep);position:relative}
 #pg{position:fixed;right:6px;top:0;z-index:60;font-size:1.3rem;pointer-events:none;transition:top .1s}
-#mus,#adm{position:fixed;z-index:70;width:46px;height:46px;border-radius:50%;border:0;font-size:1.3rem;cursor:pointer;bottom:calc(14px + env(safe-area-inset-bottom,0px));box-shadow:0 4px 14px rgba(194,65,122,.5);background:#fff}
-#mus{right:14px;display:none}#adm{left:14px;display:none}
-#ap{position:fixed;inset:0;z-index:98;background:rgba(255,234,242,.96);overflow:auto;padding:1.2rem;display:none}#ap.on{display:block}
-#ap .in{max-width:640px;margin:auto}#ap h4{margin:1.4rem 0 .3rem;color:var(--deep)}
-.row{display:flex;gap:.5rem;align-items:center;margin:.3rem 0}.row small{min-width:60px}
+#mus{position:fixed;z-index:70;width:46px;height:46px;border-radius:50%;border:0;font-size:1.3rem;cursor:pointer;bottom:calc(14px + env(safe-area-inset-bottom,0px));box-shadow:0 4px 14px rgba(194,65,122,.5);background:#fff;right:14px;display:none}
 @media(max-width:600px){section{padding:3.5rem 1rem}.gift{width:110px;height:110px}.pol{width:calc(var(--w)*.62)}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important}}
 #gate{background:linear-gradient(120deg,#ffeaf2,#ffd6e3,#ff9fc3,#e6d8ff,#fff,#ffeaf2);background-size:400% 400%;animation:gGr 20s ease infinite}
@@ -122,11 +118,77 @@ footer{text-align:center;padding:2rem 1rem;font-family:"Great Vibes";font-size:1
 #mus{background:linear-gradient(135deg,#ff8fb8,#ff5c9a);color:#fff}#mus.on{animation:glow 2.4s infinite,bob 1.6s ease-in-out infinite}
 #mp{position:fixed;z-index:70;right:70px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:none;align-items:center;gap:.4rem;padding:.35rem .8rem;border-radius:99px;background:rgba(255,255,255,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:2px solid rgba(255,143,184,.85);box-shadow:0 6px 22px rgba(255,92,154,.45);max-width:calc(100vw - 84px);animation:fi .4s}
 #mp.on{display:flex}#mp button{border:0;background:none;font-size:1.3rem;cursor:pointer;padding:.2rem}#mp input{width:min(110px,26vw);accent-color:#ff5c9a}
-.th{width:64px;height:64px;object-fit:cover;border-radius:10px;background:var(--blush);flex:none}
 #mem{overflow:hidden}.fh{position:absolute;inset:0;overflow:hidden;pointer-events:none}.fh span{position:absolute;bottom:-6%}#gal{position:relative;z-index:1}
 .pol{opacity:0;position:relative}.pol.v{animation:pIn .9s both var(--d,0ms)}@keyframes pIn{from{opacity:0;translate:0 60px;scale:.8}to{opacity:1;translate:0 0;scale:1}}
 .pol:hover{box-shadow:0 14px 36px rgba(255,92,154,.6)}.pol:before{content:"";position:absolute;top:-11px;left:50%;width:74px;height:22px;margin-left:-37px;background:rgba(255,179,207,.75);rotate:-3deg;z-index:2}
 #tt{position:fixed;left:50%;bottom:90px;translate:-50% 0;z-index:120;background:#fff;color:var(--deep);padding:.6rem 1.1rem;border-radius:99px;box-shadow:0 6px 20px rgba(194,65,122,.4);font-weight:700;opacity:0;transition:opacity .3s;pointer-events:none;max-width:90vw;text-align:center}#tt.on{opacity:1}
+@media(min-width:481px) and (max-width:1024px){
+section{padding:4rem clamp(1.25rem,4vw,2.5rem)}
+#grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1.25rem}
+#gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:1.25rem;max-width:860px;padding:.5rem}
+.pol{width:100%;max-width:260px;justify-self:center;transform:none}
+.pol:hover{transform:scale(1.03)}
+}
+@media(max-width:480px){
+section{padding:3rem .85rem}
+#hero{min-height: min(100vh,900px);padding:2rem .85rem}
+#hero .t{width:100%;max-width:34rem}
+#hero h1{font-size:clamp(1.9rem,8.5vw,3rem);line-height:1.08}
+#hero p{font-size:1rem}
+#gate .card{padding:1.5rem 1rem;max-height:calc(100vh - 2rem);overflow-y:auto}
+#gate .card{max-height:calc(100dvh - 2rem)}
+#gate h1{font-size:clamp(2.2rem,10vw,3rem)}
+.ta{font-size:clamp(1.05rem,5vw,1.4rem)}
+.btn{min-height:48px;padding:.75rem 1.15rem;font-size:.95rem}
+.btn.sm{min-height:44px;padding:.5rem .85rem}
+#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem .5rem}
+.gift{width:min(110px,30vw);height:min(110px,30vw)}
+#tl{padding-left:1.8rem}
+#tl:before{left:.35rem}
+.ch{padding:1rem .9rem}
+.ch:before{left:-2.1rem}
+#gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;max-width:100%}
+.pol{width:100%;max-width:none;padding:.55rem .55rem .75rem;transform:none}
+.pol:hover{transform:scale(1.03)}
+.pol p{font-size:clamp(.9rem,4vw,1.1rem);overflow-wrap:anywhere}
+#env{width:min(230px,calc(100vw - 48px))}
+#let{padding:1.2rem;font-size:clamp(1.2rem,5vw,1.5rem)}
+#fin h2{font-size:clamp(1.75rem,7vw,2.4rem)}
+.big{font-size:clamp(2rem,9vw,3.5rem);line-height:1.15}
+#gm{padding:.75rem}
+.mc{padding:1.5rem 1rem;max-height:calc(100dvh - 1.5rem);overflow-y:auto}
+#lb{padding:.75rem}
+#lb img{max-width:100%;max-height:70vh}
+.nv{font-size:2rem;padding:.45rem}
+#mus{width:48px;height:48px}
+#mp{right:68px;gap:.2rem;padding:.25rem .4rem;max-width:calc(100vw - 132px)}
+#mp button{min-width:44px;min-height:44px;padding:.15rem;font-size:1.2rem}
+#mp input{width:min(76px,20vw);min-width:48px;height:44px}
+}
+@media(max-width:360px){
+section{padding-right:.7rem;padding-left:.7rem}
+#gal{gap:.7rem}
+.pol{padding:.45rem .45rem .65rem}
+.cd{width:6px}
+.cn{gap:4px}
+#mp{max-width:calc(100vw - 124px)}
+#mp input{width:48px;min-width:40px}
+}
+/* mobile fixes: safe-centred gate card, compact gate, last gift centred, lightbox arrows */
+#gate .card{margin:auto}
+.nv{text-shadow:0 0 6px rgba(0,0,0,.8)}
+@media(max-width:600px){
+#gate{padding-bottom:clamp(110px,24vh,180px)}
+#gb .fr{width:clamp(120px,28vh,190px);margin-right:calc(clamp(120px,28vh,190px)/-2)}
+}
+@media(max-width:480px){
+#gate .card{max-height:none;overflow:visible;padding:1.2rem 1rem}
+#gate h1{font-size:clamp(2rem,9vw,2.6rem)}
+#gate .lock{font-size:2.8rem}
+#gate .card p{margin:.3rem 0}
+.ta{margin:.1rem 0 .5rem}
+.gift:last-child:nth-child(odd){grid-column:1/-1}
+}
 </style></head><body>
 <div id="bg"></div><canvas id="fx"></canvas><div id="pg">💗</div>
 <div id="ld" style="position:fixed;inset:0;z-index:99;background:#ffeaf2;display:flex;align-items:center;justify-content:center;font-size:3.4rem;transition:opacity .8s"><span class="lock">💗</span></div>
@@ -154,14 +216,13 @@ footer{text-align:center;padding:2rem 1rem;font-family:"Great Vibes";font-size:1
 <button class="q" id="hn" title="Need a hint?">❓</button><div id="hint" style="font-size:.9rem;min-height:1.4em"></div>
 </div></div>
 <main id="site"></main>
-<button id="mus" title="Music">🎵</button><button id="adm" title="Customize">⚙️</button>
+<button id="mus" title="Music">🎵</button>
 <div class="modal" id="gm"><div class="mc glass" id="gc"></div></div>
 <div id="lb"><button class="nv" style="left:0" id="pv">‹</button><img id="li" alt=""><p id="lc" class="script" style="font-size:1.8rem;margin:0;color:#fff"></p><button class="btn sm" id="lx">Close ✕</button><button class="nv" style="right:0" id="nt">›</button></div>
-<div id="ap"><div class="in glass" style="padding:1.2rem" id="apc"></div></div>
 <script>
 const $=(s,e=document)=>e.querySelector(s),mk=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e};
 const D={clues:["I really love calling you by this name. ❤️","You might have seen me mention this name in my birthday wishes, WhatsApp status or Instagram story. 👀","This is the name under which I have saved your contact on my phone. 📱"],photos:Array.from({length:10},()=>({id:"",cap:"Our little moment 💗"})),hero:"",music:"",hash:"",salt:"",letter:"Different paths, different dreams, but one friendship that will always mean something special. ❤️"};
-let S=JSON.parse(JSON.stringify(D)),db,assets,owner=false,unlocked=false,ci=0;
+let S=JSON.parse(JSON.stringify(D)),unlocked=false,ci=0;
 const GIFTS=[["Your Kindness","Your kindness is one of the most beautiful things about you. The way you care for people and the way you treat others makes you truly special."],["Your Maturity","I genuinely admire your maturity. The way you understand situations, think deeply and handle things makes me respect you even more."],["Your Smile and Positivity","Even in difficult situations, you manage to smile and handle everything so beautifully. I love how you face situations without losing yourself."],["The Respect You Give Me","Thank you for always respecting me, my feelings and my thoughts. The respect you give me means more than you know."],["Our Friendship","No matter how many problems or misunderstandings come our way, I love how we keep trying to hold on to this friendship. It means a lot to me."],["Your Honesty","One thing I genuinely appreciate is that whenever I make a mistake, you tell me directly to my face. You never talk behind my back. Your honesty is something I truly value."],["Your Eyes ❤️","And lastly, the thing I love the most... YOUR EYES! I don't think I need to explain this one. They are simply my favourite."]];
 const CH=[["Chapter 1 – The Same School","We studied in the same school during 12th standard. We were around each other, but surprisingly, we didn't really know each other properly until the end of 12th."],["Chapter 2 – The First Call","Even though we didn't talk much before, everything started changing after our last exam.\n\nYou were the first friend to call me after the exam.\n\nThat call made me feel so special. You made me feel important in a way I will never forget.\n\n<span class=hl>You were the first person who called me after our last exam. ❤️</span>"],["Chapter 3 – Endless Conversations","After that, we started talking a lot. We shared so many conversations, laughed together, fought over silly things and created memories that I will always carry."],["Chapter 4 – Our First Year","Our first year came with so many situations, problems, misunderstandings and arguments.\n\nBut somehow, we kept going. We fought, we made up, we annoyed each other and still managed to create a beautiful chapter of friendship."],["Chapter 5 – Things I Wish I Could Fix","I know there were times when I hurt you or behaved in ways I shouldn't have.\n\nI have made mistakes, and I know that simply saying sorry cannot undo everything.\n\nBut I genuinely want to give my best to see you happy and successful in your future."],["Chapter 6 – Our Separate Journeys","Now our paths may slowly become different.\n\nWe will move towards our own careers, responsibilities, dreams and goals.\n\nLife may take us in different directions, but the memories we created will always remain a beautiful chapter in my life."],["Chapter 7 – You Will Always Be My Person","Whenever something difficult happens in my life, you will definitely be one of the first people who comes to my mind.\n\nYou are someone I would naturally want to share my happiness and sadness with.\n\nYou understand me in ways that not everyone can.\n\nEven when I behave rudely, you have often tried to understand me and treated me with kindness.\n\nThank you for being that person."]];
 // floating background
@@ -176,25 +237,23 @@ function show(){for(let i=0;i<8;i++)setTimeout(()=>{burst(innerWidth*(.15+Math.r
 function full(){show();for(let i=0;i<30;i++)setTimeout(()=>hearts(Math.random()*innerWidth,innerHeight-40,1),i*60)}
 let lm=0;addEventListener("pointermove",e=>{if(e.pointerType==="touch"||Date.now()-lm<70)return;lm=Date.now();hearts(e.clientX,e.clientY,1,["♥"])});
 addEventListener("scroll",()=>{const m=document.documentElement.scrollHeight-innerHeight;$("#pg").style.top=(m>0?scrollY/m*(innerHeight-34):0)+"px"},{passive:true});
-// music
-let ac,mut=false,audio,tm;
-function oldMusic(){clearInterval(tm);if(audio){audio.pause();audio=null}if(S.music){audio=new Audio("/_blob/"+S.music);audio.loop=true;audio.muted=mut;audio.play().catch(()=>{});return}
-try{ac=ac||new AudioContext();ac.resume()}catch(e){return}const n=[523,659,784,880,784,659,587,698];let i=0;tm=setInterval(()=>{if(mut||ac.state!=="running")return;const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=n[i++%8];g.gain.setValueAtTime(.05,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+1.2);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+1.3)},650)}
-$("#mus").onclick=()=>{mut=!mut;if(audio)audio.muted=mut;$("#mus").textContent=mut?"🔇":"🎵"};
-// storage
-const img=id=>id?"/_blob/"+id:"";
-async function load(){try{db=await claude.use("db");assets=await claude.use("assets");const u=await claude.use("user");owner=(await u?.isOwner())??false;
-if(db){const sn=await Promise.race([db.doc("site/settings").get(),new Promise((_,r)=>setTimeout(r,10000))]);if(sn.exists)S={...D,...sn.data()};db.doc("site/settings").onSnapshot(x=>{if(x.exists&&!x.metadata?.fromCache){S={...D,...x.data()};clue()}})}}catch(e){}
-$("#adm").style.display=owner?"block":"none";$("#ld").style.opacity=0;setTimeout(()=>$("#ld").remove(),800);clue()}
-let sv;function save(){clearTimeout(sv);sv=setTimeout(async()=>{try{await db.doc("site/settings").set(S)}catch(e){alert("Could not save: "+(e.message||e))}},500)}
+// static settings and media
+const img=id=>id||"";
+async function loadStatic(){const r=await fetch("./settings.json",{cache:"no-cache"});if(!r.ok)throw Error(`settings.json returned HTTP ${r.status}`);
+const config=await r.json();if(!config||!Array.isArray(config.photos))throw Error("settings.json must contain a photos array");
+const photos=config.photos.map((p,i)=>{if(!p||typeof p.file!=="string"||!p.file)throw Error(`Photo ${i+1} has no file path`);return{id:p.file,cap:typeof p.caption==="string"?p.caption:D.photos[i]?.cap||"Our little moment 💗"}});
+S={...D,...config,photos}}
+async function load(){if(location.protocol==="file:")$("#err").textContent="Local file preview cannot load settings.json. Serve this folder over HTTP, then open its localhost URL.";
+else try{await loadStatic()}catch(e){console.error("Could not load website settings.",e);$("#err").textContent="Could not load the website settings. Please refresh and try again."}
+$("#ld").style.opacity=0;setTimeout(()=>$("#ld").remove(),800);clue()}
 async function hp(pw,salt){const k=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw.trim()),"PBKDF2",false,["deriveBits"]);const b=await crypto.subtle.deriveBits({name:"PBKDF2",salt:new TextEncoder().encode(salt),iterations:100000,hash:"SHA-256"},k,256);return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
 // gate
 function clue(){const c=$("#clue");c.style.animation="none";c.offsetWidth;c.style.animation="";c.innerHTML=`<b class="hr">💗</b> ${esc(S.clues[ci])}`;$("#nx").style.display=ci>1?"none":""}
 $("#nx").onclick=()=>{ci=Math.min(2,ci+1);clue()};
 $("#hn").onclick=()=>{$("#hint").textContent="Think about the name only the two of us share… 💭"};
 $("#pw").onkeydown=e=>{if(e.key==="Enter")$("#go").click()};
-$("#go").onclick=async e=>{const er=$("#err");er.textContent="";if(!S.hash){er.textContent=db?"The password hasn't been set yet.":"Please open this page while signed in to claude.ai.";return}
-const ok=(await hp($("#pw").value,S.salt))===S.hash;if(!ok){er.textContent="Oops! That's not it, my dear! Try again. 💕";$("#gate .card").animate([{transform:"translateX(-8px)"},{transform:"translateX(8px)"},{transform:"none"}],300);return}
+$("#go").onclick=async e=>{const er=$("#err");er.textContent="";if(!S.hash||!S.salt){er.textContent=location.protocol==="file:"?"Serve this folder over HTTP and open its localhost URL to load the website settings.":"The password verifier is missing from settings.json.";return}
+prime();const ok=(await hp($("#pw").value,S.salt))===S.hash;if(!ok){if(A.pre){A.pre.pause();A.pre=null}er.textContent="Oops! That's not it, my dear! Try again. 💕";$("#gate .card").animate([{transform:"translateX(-8px)"},{transform:"translateX(8px)"},{transform:"none"}],300);return}
 $("#lk").textContent="🔓";$("#lk").classList.add("open");burst(innerWidth/2,innerHeight/2,120);hearts(innerWidth/2,innerHeight/2,16);music();$("#mus").style.display="block";
 $("#gate .card").innerHTML='<h1>Yayyy! You unlocked our little world! ❤️</h1>';setTimeout(()=>{$("#gate").style.opacity=0;unlocked=true;render();setTimeout(()=>$("#gate").remove(),1000)},2300)};
 // site
@@ -205,7 +264,7 @@ const gl=ph.map((p,k)=>`<div class="pol" data-k="${k}" style="--r:${[-5,4,-2,6,-
 $("#site").innerHTML=`<section id="hero"><div class="im" style="${S.hero?`--hb:url(${img(S.hero)})`:""}"></div><div class="t"><h1>HAPPY BIRTHDAY, MY FAVOURITE PERSON! ❤️</h1><p>To the person who makes my life more beautiful just by being in it.</p><button class="btn" id="st">Start Our Little Journey ✨</button></div></section>
 <section id="gifts"><h2>7 Little Things I Love About You ❤️</h2><p class="sub">There are countless reasons, but here are some of my favourites...</p><div id="grid">${g}</div></section>
 <section id="story"><h2>Our Friendship Story 💗</h2><p class="sub">From being strangers in the same school to becoming an unforgettable part of each other's lives...</p><div id="tl">${t}</div><p class="end">Different paths, different dreams, but one friendship that will always mean something special. ❤️</p></section>
-<section id="mem"><div class="fh">${fh()}</div><h2>Our Memories 📸</h2><p class="sub">Little moments, endless memories and a friendship I will always treasure. ❤️</p><div id="gal">${gl}</div>${owner?'<p style="text-align:center;position:relative"><button class="btn sm" id="mg">Manage photos ✏️</button></p>':""}</section>
+<section id="mem"><div class="fh">${fh()}</div><h2>Our Memories 📸</h2><p class="sub">Little moments, endless memories and a friendship I will always treasure. ❤️</p><div id="gal">${gl}</div></section>
 <section id="lt" style="text-align:center"><h2>A Secret Letter 💌</h2><p class="sub">Tap the envelope</p><div id="env"><div class="pp">💌</div><div class="fl"></div><div class="bk"></div></div><div id="let" class="glass">${esc(S.letter).replace(/\n/g,"<br>")}</div><p><button class="btn" id="fb">Make Some Magic ✨</button></p></section>
 <section id="fin"><div class="bl" style="left:6%;top:12%">🎈</div><div class="bl" style="right:7%;top:20%;animation-delay:-1s">🎈</div><div class="bl" style="left:14%;bottom:14%;animation-delay:-2s">🎈</div><div class="bl" style="right:12%;bottom:10%;animation-delay:-.5s">🎈</div>
 <div class="cake"><div class="cn">${'<div class="cd"></div>'.repeat(21)}</div><div class="tr t1"></div><div class="tr t2"></div><div class="tr t3"></div></div>
@@ -215,7 +274,7 @@ $("#site").innerHTML=`<section id="hero"><div class="im" style="${S.hero?`--hb:u
 $("#st").onclick=()=>$("#gifts").scrollIntoView();$("#rp").onclick=()=>scrollTo({top:0});$("#fb").onclick=full;
 $("#env").onclick=()=>{$("#env").classList.toggle("open");$("#let").classList.toggle("on")};
 document.querySelectorAll(".gift").forEach(b=>b.onclick=e=>{const i=+b.dataset.i;b.classList.add("open");const r=b.getBoundingClientRect();hearts(r.left+65,r.top,10);burst(r.left+65,r.top,i==6?120:50);setTimeout(()=>{$("#gc").innerHTML=`<div style="font-size:2.6rem">${i==6?"👀✨":"🎁"}</div><h3>${GIFTS[i][0]}</h3><p>${GIFTS[i][1]}</p><button class="btn sm" id="gx">Close & open another 💝</button>`;$("#gm").classList.add("on");$("#gx").onclick=()=>{$("#gm").classList.remove("on");b.classList.remove("open")}},500)});
-document.querySelectorAll(".pol").forEach((p,i)=>{p.onclick=()=>lbo(+p.dataset.k);p.style.setProperty("--d",i*90+"ms");pio.observe(p)});$("#mg")&&($("#mg").onclick=()=>{admin();$("#ap").classList.add("on");setTimeout(()=>$("#phs")?.scrollIntoView(),60)});
+document.querySelectorAll(".pol").forEach((p,i)=>{p.onclick=()=>lbo(+p.dataset.k);p.style.setProperty("--d",i*90+"ms");pio.observe(p)});
 window._ph=ph;const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("v");io.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll(".ch").forEach(c=>io.observe(c));
 new IntersectionObserver(es=>{if(es[0].isIntersecting)show()},{threshold:.5}).observe($(".cake"));scrollTo(0,y)}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -223,27 +282,6 @@ let lk=0;function lbo(k){lk=(k+_ph.length)%_ph.length;const li=$("#li");li.style
 $("#lx").onclick=()=>$("#lb").classList.remove("on");$("#pv").onclick=()=>lbo(lk-1);$("#nt").onclick=()=>lbo(lk+1);
 addEventListener("keydown",e=>{if(!$("#lb").classList.contains("on"))return;if(e.key=="Escape")$("#lx").click();if(e.key=="ArrowLeft")lbo(lk-1);if(e.key=="ArrowRight")lbo(lk+1)});
 $("#gm").onclick=e=>{if(e.target.id=="gm")$("#gx")?.click()};
-// admin
-async function up(f,max=1600){if(!assets)throw Error("Uploads aren't available");if(f.type.startsWith("image/")){const b=await createImageBitmap(f),k=Math.min(1,max/Math.max(b.width,b.height)),c=document.createElement("canvas");c.width=b.width*k;c.height=b.height*k;c.getContext("2d").drawImage(b,0,0,c.width,c.height);f=await new Promise(r=>c.toBlob(r,"image/jpeg",.85))}return(await assets.upload(f)).id}
-function admin(){const a=$("#apc");a.innerHTML=`<h2 style="font-size:2.4rem">Customize ⚙️</h2><p>Changes save automatically.</p>
-<h4>Password</h4><div class="row"><input id="np" type="text" placeholder="New password"><button class="btn sm" id="sp">Set</button></div><small>${S.hash?"A password is set.":"No password set yet."} Case-sensitive.</small>
-<h4>Clues</h4>${S.clues.map((c,i)=>`<input type="text" data-c="${i}" value="${esc(c)}">`).join("")}
-<h4>Main photo (both of you)</h4><input type="file" accept="image/*" id="hf"><small>${S.hero?"Uploaded ✓":"None yet"}</small>
-<h4>Background music (optional)</h4><input type="file" accept="audio/*" id="mf"><small>${S.music?"Custom music ✓":"Using soft built-in melody"}</small> ${S.music?'<button class="btn sm" id="mr">Reset</button>':""}
-<h4>Secret letter</h4><textarea id="lt2" rows="5">${esc(S.letter)}</textarea>
-<h4 id="phs">10 memory photos</h4><small>JPG, JPEG, PNG or WEBP. Replace or delete any photo; captions save automatically.</small>${S.photos.map((p,i)=>`<div class="row" style="align-items:flex-start"><img class="th" data-t="${i}" ${p.id?`src="${img(p.id)}"`:""} alt=""><div style="flex:1;min-width:0"><small>Photo ${i+1}${p.id?" ✓":" (empty)"}</small><input type="file" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" data-p="${i}">${p.id?`<button class="btn sm" data-d="${i}">Delete 🗑</button>`:""}<input type="text" data-cap="${i}" value="${esc(p.cap)}" placeholder="Caption"></div></div>`).join("")}
-<p><button class="btn" id="ad">Done</button></p>`;
-$("#sp").onclick=async()=>{const v=$("#np").value.trim();if(!v)return;S.salt=crypto.randomUUID();S.hash=await hp(v,S.salt);save();alert("Password saved ✓");admin()};
-a.querySelectorAll("[data-c]").forEach(e=>e.oninput=()=>{S.clues[+e.dataset.c]=e.value;save();clue()});
-$("#lt2").oninput=e=>{S.letter=e.target.value;save()};
-const upl=async(f,fn)=>{if(!f)return;try{fn(await up(f,f.type.startsWith("audio")?0:1600));save();admin()}catch(e){alert(e.message||e)}};
-$("#hf").onchange=e=>upl(e.target.files[0],id=>S.hero=id);$("#mf").onchange=e=>upl(e.target.files[0],id=>{S.music=id;if(unlocked)music()});
-$("#mr")&&($("#mr").onclick=()=>{S.music="";save();admin()});
-a.querySelectorAll("[data-p]").forEach(e=>e.onchange=async()=>{const f=e.files[0],i=+e.dataset.p;if(!f)return;if(!/^image\/(jpeg|png|webp)$/.test(f.type)){alert("Please choose a JPG, JPEG, PNG or WEBP photo.");e.value="";return}a.querySelector(`[data-t="${i}"]`).src=URL.createObjectURL(f);alert("Uploading…");try{const old=S.photos[i].id,id=await up(f);S.photos[i].id=id;save();if(old)try{await assets.delete(old)}catch(x){}alert("Photo saved ✓");admin()}catch(x){alert(x.message||x)}});
-a.querySelectorAll("[data-d]").forEach(b=>b.onclick=async()=>{const i=+b.dataset.d;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Tap again to confirm";setTimeout(()=>{b.dataset.c="";b.textContent="Delete 🗑"},3000);return}const old=S.photos[i].id;S.photos[i].id="";save();try{await assets.delete(old)}catch(x){}alert("Photo deleted");admin()});
-a.querySelectorAll("[data-cap]").forEach(e=>e.oninput=()=>{S.photos[+e.dataset.cap].cap=e.value;save()});
-$("#ad").onclick=()=>{$("#ap").classList.remove("on");if(unlocked)render()}}
-$("#adm").onclick=()=>{admin();$("#ap").classList.add("on")};
 (function(){const g=$("#gb"),L1=$(".l1",g),L2=$(".l2",g),M=innerWidth<600,R=(a,b)=>a+Math.random()*(b-a),P=a=>a[Math.floor(Math.random()*a.length)];
 const sp=(h,c,st,an,L=L2)=>{const e=mk("span","p "+c,h);e.style.cssText=st;if(an)e.style.animation=an;L.append(e);return e};
 const pos=()=>`left:${R(0,96)}%;`,wd=()=>`--ax:${R(-60,60)}px;--ay:${R(-60,60)}px;--bx:${R(-60,60)}px;--by:${R(-60,60)}px;`;
@@ -278,8 +316,9 @@ const CHD=[[261.6,329.6,392,523.3],[196,246.9,293.7,392],[220,261.6,329.6,440],[
 function note(f,t,v){const c=A.ctx,o=c.createOscillator(),o2=c.createOscillator(),g=c.createGain();o.type="triangle";o2.type="sine";o.frequency.value=f;o2.frequency.value=f*2;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.02);g.gain.exponentialRampToValueAtTime(.0008,t+2.2);o.connect(g);o2.connect(g);g.connect(A.master);o.start(t);o2.start(t);o.stop(t+2.3);o2.stop(t+2.3)}
 function tick(){if(A.ctx.state!=="running")return;const c=CHD[Math.floor(A.step/8)%4],i=A.step%8,t=A.ctx.currentTime+.03;note(c[PT[i]],t,.08);if(i==0)note(c[0]/2,t,.13);if(i==4)note(c[2]/2,t,.09);if(i==0||i==4)note(c[3],t+.2,.045);A.step++}
 let fiv;function lvl(l,ms,done){clearInterval(fiv);if(A.audio){const a=A.audio,s=a.volume,t0=Date.now();fiv=setInterval(()=>{const p=Math.min(1,(Date.now()-t0)/ms);a.volume=Math.max(0,Math.min(1,s+(l-s)*p));if(p==1){clearInterval(fiv);done&&done()}},40)}else if(A.master){const g=A.master.gain,n=A.ctx.currentTime;g.cancelScheduledValues(n);g.setValueAtTime(g.value,n);g.linearRampToValueAtTime(l,n+ms/1000);done&&setTimeout(done,ms)}else done&&done()}
+function prime(){if(!S.music||A.pre||A.audio)return;try{const a=new Audio(S.music);a.loop=true;a.muted=true;A.pre=a;a.play().then(()=>{a.muted=false;if(A.audio!==a){a.pause();a.currentTime=0}}).catch(()=>{})}catch(e){}}
 function stopSrc(){clearInterval(A.tm);if(A.audio){A.audio.pause();A.audio=null}}
-function music(){stopSrc();A.play=true;if(S.music){A.audio=new Audio("/_blob/"+S.music);A.audio.loop=true;A.audio.volume=0;A.audio.play().catch(()=>{A.play=false;A.blocked=true;ui()})}else{A.play=false;ui();return}lvl(A.mut?0:A.vol,2000);ui()}
+function music(){stopSrc();A.play=true;if(S.music){A.audio=A.pre||new Audio(S.music);A.pre=null;A.audio.loop=true;A.audio.volume=0;A.audio.play().catch(()=>{A.play=false;A.blocked=true;ui()})}else{A.play=false;ui();return}lvl(A.mut?0:A.vol,2000);ui()}
 function toggle(){if(A.play){A.play=false;lvl(0,800,()=>{if(!A.play){A.audio?A.audio.pause():clearInterval(A.tm)}})}else{A.play=true;if(A.audio)A.audio.play().catch(()=>{A.play=false;ui()});else if(S.music){music();return}else{A.play=false}lvl(A.mut?0:A.vol,1500)}ui()}
 const mp=mk("div");mp.id="mp";mp.innerHTML='<button id="mpp" title="Play / Pause">⏸</button><button id="mpm" title="Mute / Unmute">🔊</button><input id="mpv" type="range" min="0" max="100" value="60" aria-label="Volume">';document.body.append(mp);
 function ui(){$("#mpp").textContent=A.play?"⏸":"▶";$("#mpm").textContent=A.mut?"🔇":"🔊";$("#mus").textContent=A.play&&!A.mut?"🎵":"🔇";$("#mus").classList.toggle("on",A.play&&!A.mut)}
